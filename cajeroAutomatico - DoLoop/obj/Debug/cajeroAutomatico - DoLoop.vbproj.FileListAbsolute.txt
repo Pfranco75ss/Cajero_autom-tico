@@ -1,0 +1,23 @@
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.exe.config
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.exe
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.pdb
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.xml
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.vbproj.AssemblyReference.cache
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico___DoLoop.Resources.resources
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.vbproj.GenerateResource.cache
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.vbproj.CoreCompileInputs.cache
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.exe
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.xml
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\Visual Basic\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.pdb
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.exe.config
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.exe
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.pdb
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\bin\Debug\cajeroAutomatico - DoLoop.xml
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.vbproj.AssemblyReference.cache
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.exe.config
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico___DoLoop.Resources.resources
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.vbproj.GenerateResource.cache
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.vbproj.CoreCompileInputs.cache
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.exe
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.xml
+H:\Tecnologia\GIT and GITHUB\Conexion GITHUB - Proyects\VB\Cajero automatico\cajeroAutomatico - DoLoop\obj\Debug\cajeroAutomatico - DoLoop.pdb
